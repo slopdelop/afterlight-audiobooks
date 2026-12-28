@@ -26,7 +26,7 @@ export function loadAudioAt(audio,src,position,{duration,signal,timeoutMs=45000}
 /** Resolve just one next source while playback is active, without loading another media element. */
 export function createPreparedSource(resolve,{release=src=>{if(src.startsWith('blob:'))URL.revokeObjectURL(src);}}={}){
  let entry=null;
- const key=c=>JSON.stringify([c.id,c.src]);
+ const key=c=>JSON.stringify([c.id,c.src,c.audioRevision]);
  function clear(){const old=entry;entry=null;if(old?.src)release(old.src);}
  return {
   prepare(chapter){
