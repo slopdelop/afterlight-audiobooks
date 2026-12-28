@@ -462,6 +462,29 @@
           "archiveSrc": "audio/shadow-monger-book-one/chapter-25.mp3"
         }
       ]
+    },
+    {
+      "id": "hollow-throne-stories",
+      "title": "The Hollow Throne: The Short Stories Collection",
+      "series": "Star Wars",
+      "author": "Unofficial short fiction",
+      "narrator": "Julian Vale · Ensemble cast",
+      "cover": "assets/hollow-throne-stories.png",
+      "artwork": "assets/hollow-throne-stories-square.png",
+      "description": "The Emperor has been looking forward to his new chair. Then his walking stick taps the arm.",
+      "note": "A standalone story in each chapter. Narration and character voices are synthetic.",
+      "ongoing": true,
+      "chapters": [
+        {
+          "id": "hollow-throne-stories-01",
+          "number": 1,
+          "title": "The Literal Hollow Throne",
+          "src": "audio/hollow-throne-stories/chapter-01.mp3",
+          "duration": 1691.1419375,
+          "transcript": "text/hollow-throne-stories/chapter-01.json"
+        }
+      ],
+      "narratorId": "julian_vale"
     }
   ]
 }

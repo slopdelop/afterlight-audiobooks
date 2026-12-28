@@ -1,0 +1,1477 @@
+{
+  "schemaVersion": 1,
+  "bookId": "hollow-throne-stories",
+  "book": {
+    "id": "hollow-throne-stories",
+    "title": "The Hollow Throne: The Short Stories Collection",
+    "series": "Star Wars",
+    "author": "Unofficial short fiction",
+    "narrator": "Julian Vale · Ensemble cast",
+    "cover": "assets/hollow-throne-stories.png",
+    "artwork": "assets/hollow-throne-stories-square.png",
+    "description": "The Emperor has been looking forward to his new chair. Then his walking stick taps the arm.",
+    "note": "A standalone story in each chapter. Narration and character voices are synthetic.",
+    "ongoing": true,
+    "chapters": [
+      {
+        "id": "hollow-throne-stories-01",
+        "number": 1,
+        "title": "The Literal Hollow Throne",
+        "src": "audio/hollow-throne-stories/chapter-01.mp3",
+        "duration": 1691.1419375,
+        "transcript": "text/hollow-throne-stories/chapter-01.json"
+      }
+    ],
+    "narratorId": "julian_vale"
+  },
+  "previousBooks": [
+    {
+      "id": "hollow-throne",
+      "title": "The Hollow Throne",
+      "series": "Star Wars",
+      "author": "Your novel",
+      "narrator": "Julian Vale · Ensemble cast",
+      "cover": "assets/hollow-throne.png",
+      "artwork": "assets/hollow-throne-square.png",
+      "description": "A familiar den of scum. An Imperial archive beneath a cantina. Orders that outlive an Emperor.",
+      "note": "Complete through Chapter 31. Chapters 1–5 were listened to elsewhere; this library begins at Chapter 6.",
+      "ongoing": false,
+      "chapters": [
+        {
+          "id": "hollow-throne-06",
+          "number": 6,
+          "title": "A Familiar Den of Scum",
+          "src": "audio/hollow-throne/chapter-06.mp3",
+          "duration": 1190.86,
+          "transcript": "text/hollow-throne/chapter-06.json"
+        },
+        {
+          "id": "hollow-throne-07",
+          "number": 7,
+          "title": "The Day the Death Star Died",
+          "src": "audio/hollow-throne/chapter-07.mp3",
+          "duration": 1508.06,
+          "transcript": "text/hollow-throne/chapter-07.json"
+        },
+        {
+          "id": "hollow-throne-08",
+          "number": 8,
+          "title": "Below the Clouds",
+          "src": "audio/hollow-throne/chapter-08.mp3",
+          "duration": 1362.95,
+          "transcript": "text/hollow-throne/chapter-08.json"
+        },
+        {
+          "id": "hollow-throne-09",
+          "number": 9,
+          "title": "The Cave of Echoes",
+          "src": "audio/hollow-throne/chapter-09.mp3",
+          "duration": 2009.49,
+          "transcript": "text/hollow-throne/chapter-09.json"
+        },
+        {
+          "id": "hollow-throne-10",
+          "number": 10,
+          "title": "The Death of Darth Plagueis",
+          "src": "audio/hollow-throne/chapter-10.mp3",
+          "duration": 2112.04,
+          "transcript": "text/hollow-throne/chapter-10.json"
+        },
+        {
+          "id": "hollow-throne-11",
+          "number": 11,
+          "title": "The Voices Beneath the Cantina",
+          "src": "audio/hollow-throne/chapter-11.mp3",
+          "duration": 1636.323,
+          "transcript": "text/hollow-throne/chapter-11.json"
+        },
+        {
+          "id": "hollow-throne-12",
+          "number": 12,
+          "title": "The Carbon Room",
+          "src": "audio/hollow-throne/chapter-12.mp3",
+          "duration": 1969.878,
+          "transcript": "text/hollow-throne/chapter-12.json"
+        },
+        {
+          "id": "hollow-throne-13",
+          "number": 13,
+          "title": "The Trap at Bespin",
+          "src": "audio/hollow-throne/chapter-13.mp3",
+          "duration": 2211.88,
+          "transcript": "text/hollow-throne/chapter-13.json"
+        },
+        {
+          "id": "hollow-throne-14",
+          "number": 14,
+          "title": "What Yoda Feared",
+          "src": "audio/hollow-throne/chapter-14.mp3",
+          "duration": 1773.515,
+          "transcript": "text/hollow-throne/chapter-14.json"
+        },
+        {
+          "id": "hollow-throne-15",
+          "number": 15,
+          "title": "The Missing Body",
+          "src": "audio/hollow-throne/chapter-15.mp3",
+          "duration": 1822.47,
+          "transcript": "text/hollow-throne/chapter-15.json"
+        },
+        {
+          "id": "hollow-throne-16",
+          "number": 16,
+          "title": "The Children Who Were Never Found",
+          "src": "audio/hollow-throne/chapter-16.mp3",
+          "duration": 2209.045,
+          "transcript": "text/hollow-throne/chapter-16.json"
+        },
+        {
+          "id": "hollow-throne-17",
+          "number": 17,
+          "title": "The Emperor's Last Order",
+          "src": "audio/hollow-throne/chapter-17.mp3",
+          "duration": 1050.382,
+          "transcript": "text/hollow-throne/chapter-17.json"
+        },
+        {
+          "id": "hollow-throne-18",
+          "number": 18,
+          "title": "The Wreck of the Second Sun",
+          "src": "audio/hollow-throne/chapter-18.mp3",
+          "duration": 1066.235,
+          "transcript": "text/hollow-throne/chapter-18.json"
+        },
+        {
+          "id": "hollow-throne-19",
+          "number": 19,
+          "title": "The Men Behind the Throne",
+          "src": "audio/hollow-throne/chapter-19.mp3",
+          "duration": 915.32,
+          "transcript": "text/hollow-throne/chapter-19.json"
+        },
+        {
+          "id": "hollow-throne-20",
+          "number": 20,
+          "title": "The Emperor's Fear",
+          "src": "audio/hollow-throne/chapter-20.mp3",
+          "duration": 1116.018,
+          "transcript": "text/hollow-throne/chapter-20.json"
+        },
+        {
+          "id": "hollow-throne-21",
+          "number": 21,
+          "title": "The Forty-Fourth Prisoner",
+          "src": "audio/hollow-throne/chapter-21.mp3",
+          "duration": 1245.663,
+          "transcript": "text/hollow-throne/chapter-21.json"
+        },
+        {
+          "id": "hollow-throne-22",
+          "number": 22,
+          "title": "The Emperor's Final Night",
+          "src": "audio/hollow-throne/chapter-22.mp3",
+          "duration": 1041.97,
+          "transcript": "text/hollow-throne/chapter-22.json"
+        },
+        {
+          "id": "hollow-throne-23",
+          "number": 23,
+          "title": "Speak with My Voice",
+          "src": "audio/hollow-throne/chapter-23.mp3",
+          "duration": 1064.26,
+          "transcript": "text/hollow-throne/chapter-23.json"
+        },
+        {
+          "id": "hollow-throne-24",
+          "number": 24,
+          "title": "Forty-Three",
+          "src": "audio/hollow-throne/chapter-24.mp3",
+          "duration": 1429.763,
+          "transcript": "text/hollow-throne/chapter-24.json"
+        },
+        {
+          "id": "hollow-throne-25",
+          "number": 25,
+          "title": "The Hollow Throne Awakens",
+          "src": "audio/hollow-throne/chapter-25.mp3",
+          "duration": 1058.63,
+          "transcript": "text/hollow-throne/chapter-25.json"
+        },
+        {
+          "id": "hollow-throne-26",
+          "number": 26,
+          "title": "No One Has to Obey",
+          "src": "audio/hollow-throne/chapter-26.mp3",
+          "duration": 964.973,
+          "transcript": "text/hollow-throne/chapter-26.json"
+        },
+        {
+          "id": "hollow-throne-27",
+          "number": 27,
+          "title": "The Fifth Chamber",
+          "src": "audio/hollow-throne/chapter-27.mp3",
+          "duration": 1043.328,
+          "transcript": "text/hollow-throne/chapter-27.json"
+        },
+        {
+          "id": "hollow-throne-28",
+          "number": 28,
+          "title": "The False Father",
+          "src": "audio/hollow-throne/chapter-28.mp3",
+          "duration": 845.367,
+          "transcript": "text/hollow-throne/chapter-28.json"
+        },
+        {
+          "id": "hollow-throne-29",
+          "number": 29,
+          "title": "The Promise of a Jedi",
+          "src": "audio/hollow-throne/chapter-29.mp3",
+          "duration": 830.41,
+          "transcript": "text/hollow-throne/chapter-29.json"
+        },
+        {
+          "id": "hollow-throne-30",
+          "number": 30,
+          "title": "The Last Command",
+          "src": "audio/hollow-throne/chapter-30.mp3",
+          "duration": 1130.94,
+          "transcript": "text/hollow-throne/chapter-30.json"
+        },
+        {
+          "id": "hollow-throne-31",
+          "number": 31,
+          "title": "The Open Door",
+          "src": "audio/hollow-throne/chapter-31.mp3",
+          "duration": 1160.385,
+          "transcript": "text/hollow-throne/chapter-31.json"
+        }
+      ],
+      "narratorId": "julian_vale"
+    },
+    {
+      "id": "shadow-monger-book-one",
+      "title": "The Shadow Monger",
+      "series": "The Shadow Monger Saga",
+      "author": "Original novel",
+      "narrator": "Synthetic ensemble · Elliot Mercer narration",
+      "cover": "assets/shadow-monger-book-one.svg",
+      "artwork": "assets/icon-512.png",
+      "description": "A neighbourhood newsletter reports tomorrow's accidents. Beneath Miraloma Park, something is learning how to keep a place forever.",
+      "note": "Complete · Book One of The Shadow Monger Saga",
+      "ongoing": false,
+      "chapters": [
+        {
+          "id": "shadow-monger-book-one-01",
+          "number": 1,
+          "title": "A Matter of the Gate",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-01.mp3",
+          "duration": 1006.540125,
+          "transcript": "text/shadow-monger-book-one/chapter-01.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-01.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-02",
+          "number": 2,
+          "title": "The Short Way Home",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-02.mp3",
+          "duration": 957.841958,
+          "transcript": "text/shadow-monger-book-one/chapter-02.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-02.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-03",
+          "number": 3,
+          "title": "Notices and Corrections",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-03.mp3",
+          "duration": 1022.7,
+          "transcript": "text/shadow-monger-book-one/chapter-03.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-03.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-04",
+          "number": 4,
+          "title": "The Man in Green",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-04.mp3",
+          "duration": 994.870042,
+          "transcript": "text/shadow-monger-book-one/chapter-04.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-04.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-05",
+          "number": 5,
+          "title": "The Missing Step",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-05.mp3",
+          "duration": 996.010042,
+          "transcript": "text/shadow-monger-book-one/chapter-05.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-05.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-06",
+          "number": 6,
+          "title": "An Independent Copy",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-06.mp3",
+          "duration": 959.500042,
+          "transcript": "text/shadow-monger-book-one/chapter-06.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-06.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-07",
+          "number": 7,
+          "title": "What the Hill Remembers",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-07.mp3",
+          "duration": 994.470125,
+          "transcript": "text/shadow-monger-book-one/chapter-07.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-07.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-08",
+          "number": 8,
+          "title": "The Ordinary Work",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-08.mp3",
+          "duration": 968.940042,
+          "transcript": "text/shadow-monger-book-one/chapter-08.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-08.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-09",
+          "number": 9,
+          "title": "The Artist's Boundary",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-09.mp3",
+          "duration": 984.540042,
+          "transcript": "text/shadow-monger-book-one/chapter-09.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-09.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-10",
+          "number": 10,
+          "title": "A Place for Everything",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-10.mp3",
+          "duration": 998.11025,
+          "transcript": "text/shadow-monger-book-one/chapter-10.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-10.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-11",
+          "number": 11,
+          "title": "The Lions at the Door",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-11.mp3",
+          "duration": 975.800167,
+          "transcript": "text/shadow-monger-book-one/chapter-11.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-11.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-12",
+          "number": 12,
+          "title": "The Overflow",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-12.mp3",
+          "duration": 934.880042,
+          "transcript": "text/shadow-monger-book-one/chapter-12.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-12.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-13",
+          "number": 13,
+          "title": "The Shape of a Claim",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-13.mp3",
+          "duration": 928.310042,
+          "transcript": "text/shadow-monger-book-one/chapter-13.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-13.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-14",
+          "number": 14,
+          "title": "The Errand",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-14.mp3",
+          "duration": 934.7,
+          "transcript": "text/shadow-monger-book-one/chapter-14.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-14.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-15",
+          "number": 15,
+          "title": "In Good Keeping",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-15.mp3",
+          "duration": 1058.890083,
+          "transcript": "text/shadow-monger-book-one/chapter-15.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-15.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-16",
+          "number": 16,
+          "title": "The Safe Route",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-16.mp3",
+          "duration": 926.11,
+          "transcript": "text/shadow-monger-book-one/chapter-16.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-16.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-17",
+          "number": 17,
+          "title": "No Such Address",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-17.mp3",
+          "duration": 925.36,
+          "transcript": "text/shadow-monger-book-one/chapter-17.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-17.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-18",
+          "number": 18,
+          "title": "The Neighbour Who Stayed",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-18.mp3",
+          "duration": 931.321958,
+          "transcript": "text/shadow-monger-book-one/chapter-18.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-18.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-19",
+          "number": 19,
+          "title": "Instructions for an Opening",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-19.mp3",
+          "duration": 882.980083,
+          "transcript": "text/shadow-monger-book-one/chapter-19.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-19.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-20",
+          "number": 20,
+          "title": "The Offer of Shelter",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-20.mp3",
+          "duration": 1017.75,
+          "transcript": "text/shadow-monger-book-one/chapter-20.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-20.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-21",
+          "number": 21,
+          "title": "Rod Iron Manor",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-21.mp3",
+          "duration": 1016.800083,
+          "transcript": "text/shadow-monger-book-one/chapter-21.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-21.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-22",
+          "number": 22,
+          "title": "The House That Kept Them",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-22.mp3",
+          "duration": 1020.78,
+          "transcript": "text/shadow-monger-book-one/chapter-22.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-22.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-23",
+          "number": 23,
+          "title": "The Return Joint",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-23.mp3",
+          "duration": 1072.89,
+          "transcript": "text/shadow-monger-book-one/chapter-23.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-23.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-24",
+          "number": 24,
+          "title": "What Remained",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-24.mp3",
+          "duration": 1002.94,
+          "transcript": "text/shadow-monger-book-one/chapter-24.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-24.mp3"
+        },
+        {
+          "id": "shadow-monger-book-one-25",
+          "number": 25,
+          "title": "A Fresh Pair of Hands",
+          "src": "https://raw.githubusercontent.com/slopdelop/afterlight-audiobooks/10efb99ba0f45102d268424b2ece6c584b0b160a/audio/shadow-monger-book-one/chapter-25.mp3",
+          "duration": 1059.241958,
+          "transcript": "text/shadow-monger-book-one/chapter-25.json",
+          "archiveSrc": "audio/shadow-monger-book-one/chapter-25.mp3"
+        }
+      ]
+    }
+  ],
+  "previousAssets": [
+    {
+      "path": "assets/character-voice-policy.json",
+      "bytes": 1446,
+      "sha256": "a2a3869c3691ce73d924d60b4262d44f711c35441289398bd938d7c3caca56cd"
+    },
+    {
+      "path": "assets/hollow-throne-square.png",
+      "bytes": 40426,
+      "sha256": "c2e81a96787ac88a2dfab91ca21683cc8d73972cc9be222f99780a714ae32646"
+    },
+    {
+      "path": "assets/hollow-throne.png",
+      "bytes": 24472,
+      "sha256": "5eaa347f06603ac6932c617011f21aa89cdd6c3f036234c80302b1825d8253a6"
+    },
+    {
+      "path": "assets/icon-180.png",
+      "bytes": 1151,
+      "sha256": "125b0ecfae65c7b5c0b39626fe817e9044b90be5bf1d319c3ad93781d5a58ec7"
+    },
+    {
+      "path": "assets/icon-192.png",
+      "bytes": 1237,
+      "sha256": "d2292610dc62393a84a725fe7f90dcb733de4f52b6971af0b5446a1006e3482e"
+    },
+    {
+      "path": "assets/icon-512.png",
+      "bytes": 3725,
+      "sha256": "ec657a655cfc577c42452e892d68714ee2c2d85387bcb6c54832ec732976cd2d"
+    },
+    {
+      "path": "assets/original-casting.json",
+      "bytes": 22273,
+      "sha256": "2ac0c9a4730728ed80745d4d53a489635a9c0d9c20991f463c4839929d0e2e2a"
+    },
+    {
+      "path": "assets/selected-character-voices.json",
+      "bytes": 4829,
+      "sha256": "e71415c058b8676f3d2a4398071df72e6c84d05c60f488e44f0cee472dc5879c"
+    },
+    {
+      "path": "assets/shadow-monger-book-one.svg",
+      "bytes": 3221,
+      "sha256": "59b89901139de52973f3e8c4b53e65f21f2163ff2bc07324b5e4ab502407ae37"
+    },
+    {
+      "path": "assets/supporting-cast.json",
+      "bytes": 55911,
+      "sha256": "ff345a2880697d3e2abf082138cabc225faaaa89595affa699bb2f42b3e1f72f"
+    },
+    {
+      "path": "assets/voice-auditions.json",
+      "bytes": 2473,
+      "sha256": "723fa60785c9a6574d599b8f6b1683652423a756f0df98d018a363dd5b60b3fa"
+    },
+    {
+      "path": "assets/voice-design-round1.json",
+      "bytes": 7187,
+      "sha256": "e3892890b349b4333d223e6abd005717e03dbdbe49544d0993a0b4d1801b0835"
+    },
+    {
+      "path": "assets/voice-design.json",
+      "bytes": 48380,
+      "sha256": "c86fe4e24ccd476376a2744f1e05033b0a8550a7a5055ddc62eddbd8319ad330"
+    },
+    {
+      "path": "assets/voice-profiles.json",
+      "bytes": 73993,
+      "sha256": "ecd12344566edc24902ca479abfd17c1830fff00ab8375425c090bf4e2f18994"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-06.mp3",
+      "bytes": 23819281,
+      "sha256": "04833f31256aba8e2c9988726697cc57d003e931e0abda475df53e89eb3666f2"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-07.mp3",
+      "bytes": 30162968,
+      "sha256": "7db726791f6c3872adedfeb05966d9f35cb046bdb4bc3ecdf5a06a412ded79c9"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-08.mp3",
+      "bytes": 27260872,
+      "sha256": "9aeaf403d1e24e95abeecbd908ff187e93c67a2e5acbcd615c3f1e701e8438b5"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-09.mp3",
+      "bytes": 40191593,
+      "sha256": "ba2e02b6948f4ab3dc22412296863768d0bc09678a3ef407f5b7dd6c4b82f67c"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-10.mp3",
+      "bytes": 42242641,
+      "sha256": "242d440990b2be1ce348b2a0db1c49fa9f2cc3a7fa9b01ea8688b08f4a5cef5e"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-11.mp3",
+      "bytes": 32728567,
+      "sha256": "fdea916e824a353585f4c28cb0ba5dd3d9a011adff8cab75cb0277a7a2b485fb"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-12.mp3",
+      "bytes": 39399592,
+      "sha256": "9a2dd290bb3bc63208372a680404aa7e9da35ed19389058005b4e8a12ba25452"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-13.mp3",
+      "bytes": 44239437,
+      "sha256": "204723a73d1bbc08cbe7105db4d85f4998bb1fdf84e6aaf0a1473537209c977f"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-14.mp3",
+      "bytes": 35472235,
+      "sha256": "300c273e7357ec9fec087fd827c4d7a00ebe5fb16e12f3b92b172261c9a9a9f6"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-15.mp3",
+      "bytes": 36451434,
+      "sha256": "da8df9f6c5c58a2288b6e70309ce16a4585d8d601a34ed5c34fd1d7dd50fca25"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-16.mp3",
+      "bytes": 44182811,
+      "sha256": "4462024fd4bbdd68de8e0d752e4d41706ec57737b68a7850ab8063a74a9b923a"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-17.mp3",
+      "bytes": 21009364,
+      "sha256": "f002a93910c240062538df0faac8f5b99ac224797e794c392321c876c19e8029"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-18.mp3",
+      "bytes": 21326646,
+      "sha256": "3f99c219347ffaf437096d623d3eca02f2389df798173921650229f78e5caf39"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-19.mp3",
+      "bytes": 18308404,
+      "sha256": "1d3e91394a27b231b3ac1d1263919514437a17516d9ad87058aac997c3ad498b"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-20.mp3",
+      "bytes": 22322155,
+      "sha256": "ef3940e2489d01f81c32fe0d06127e86d019b10caffc6cdfc920509ea47b2fff"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-21.mp3",
+      "bytes": 24915126,
+      "sha256": "ee6619daed1e697cc71276514732e8f88c652d8a1458f31789d11adbd0ef8da6"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-22.mp3",
+      "bytes": 20841366,
+      "sha256": "055163b229d11ae6b06db083232a99ca0dbe6c50364b31d7102875feb91d63ce"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-23.mp3",
+      "bytes": 21287282,
+      "sha256": "c0aa20e43d8316fcf1bbfc3c7a2e5874e7dfed152ef1f8d5acb32ff565811def"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-24.mp3",
+      "bytes": 28597193,
+      "sha256": "c858fd2863abc093410fc708da3b7c8b7dbdfad9f64b899a77e1e7458fee103e"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-25.mp3",
+      "bytes": 21174487,
+      "sha256": "7cee84326dff0b7c8384353d18782c21927439cd8d09f5e730f9b3280c61a6b5"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-26.mp3",
+      "bytes": 19301519,
+      "sha256": "bc7ab9ad59020da32ffa220266b63fa87a051d1a5d5b3a024d3923c9c068b034"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-27.mp3",
+      "bytes": 20868240,
+      "sha256": "df5776c0fcd02fd401e766216f854372810a2e44f471cab26578774780208afa"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-28.mp3",
+      "bytes": 16909199,
+      "sha256": "a1155c3d04b0b20d1af15c8784957a326ae3aa511300b4d51f0bb91dbbf4276d"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-29.mp3",
+      "bytes": 16610163,
+      "sha256": "db7924bac51827b3fd8aca2174277c7d16e2a2a8e92b2fa7f824b3f159ec1104"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-30.mp3",
+      "bytes": 22620713,
+      "sha256": "c5fd5c39d31a34d3805b8ca9f46e47a9505704512383095dbef64047553bcae4"
+    },
+    {
+      "path": "audio/hollow-throne/chapter-31.mp3",
+      "bytes": 23209674,
+      "sha256": "f339a305fd5c7fbc6b41ceb48246d435801907ecae2609bc255aea5b7ab923c8"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-01.mp3",
+      "bytes": 8053327,
+      "sha256": "8a84d3fc4a4d6a5addec3a69e30e11d25caf6f1d849613f81f3d8b44eec89cff"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-02.mp3",
+      "bytes": 7663757,
+      "sha256": "bebbff5018af3b68422e2ef7fd0a987258eb5a94b528f7e2d347c73e4121fe39"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-03.mp3",
+      "bytes": 8182546,
+      "sha256": "0e5753c911606b87f827cc0fa396b081a31f5f2992875113b3017588d4201023"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-04.mp3",
+      "bytes": 7959819,
+      "sha256": "adc50b4362b956e257742d368191bcce3d49c59140e0d9af2c2b6992d0f29b7f"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-05.mp3",
+      "bytes": 7969035,
+      "sha256": "edbf3a1db9f87ddbf7c4b371a7e7226758fa33a4600e3969f457c1731f7394dd"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-06.mp3",
+      "bytes": 7677006,
+      "sha256": "9bd060a15731354128a6167ab52540b71ca7806f4d29e08bacfee77e6e512f75"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-07.mp3",
+      "bytes": 7956754,
+      "sha256": "533a5e9b1b22aa91117ddf7188a3d4f53f7b12b9ee0e7c03e1db564e063d7564"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-08.mp3",
+      "bytes": 7752460,
+      "sha256": "cfba5ff9378cbe32cabb0596a01ce7e81b41a8d2d99b1fe4fd688089fd4a150f"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-09.mp3",
+      "bytes": 7877264,
+      "sha256": "1b76773bff1820e55af1851d87035e816edfb7235d8e62d1a07fd54d4c337fd0"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-10.mp3",
+      "bytes": 7985745,
+      "sha256": "b35b9cc561fec6c13175939d60387f655811a2f20417f66d5b6bbda048993a96"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-11.mp3",
+      "bytes": 7807376,
+      "sha256": "0fe5d70852b5de19652ff9544109395bc78e993cdb49ef35f411f0f327de553b"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-12.mp3",
+      "bytes": 7480007,
+      "sha256": "9890e7c0b3f4fb0282124bb92b92541446304e26f315d9618d30aea65cbf98ae"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-13.mp3",
+      "bytes": 7427407,
+      "sha256": "7c7c71850d831126ade5026d07e9fbeedf987e5fad0d3f5a28ed42e6c6829d33"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-14.mp3",
+      "bytes": 7478469,
+      "sha256": "696aad25f4a2b5dad31ccc7efe3f64d4a5e64171cca342513438fcd90b604dbe"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-15.mp3",
+      "bytes": 8472074,
+      "sha256": "22e095f417fef603a9dde4509d21e185c2744bacbbcc82848b3dbed1acb6290d"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-16.mp3",
+      "bytes": 7409737,
+      "sha256": "1fdab0b7bcabc257cc18a5da5f158c2cf1b05bdb68e45f2b2179e6e0959f1fdf"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-17.mp3",
+      "bytes": 7403786,
+      "sha256": "2be75d0843239a0e02737db9ccebc3cae0af2dd7a5b5602873edc965655547da"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-18.mp3",
+      "bytes": 7451603,
+      "sha256": "d340e33f09e1a7ea8deb29fa797b1de1e19d1fe7785abcab0524521a81ddd63c"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-19.mp3",
+      "bytes": 7064726,
+      "sha256": "3fee0bbbbaa071902957a732b2df2a08b2cda51c33645d807512f1f24873bc0b"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-20.mp3",
+      "bytes": 8142991,
+      "sha256": "b4ecccc09feb0e6a4ee600fdcc9ddd37c571d9dd877285f2058026e493f32207"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-21.mp3",
+      "bytes": 8135305,
+      "sha256": "140f139750e05218652d8108bfb716b29b6661252b7227790ba5b409caa285f5"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-22.mp3",
+      "bytes": 8167187,
+      "sha256": "46971cc2044055f0164251c1e1e3801a49746e41ba9b0520873322115ac54666"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-23.mp3",
+      "bytes": 8584011,
+      "sha256": "6365cdf2fa814867ad76ff879400b34e456755e96ae775988e029ba40217f1e8"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-24.mp3",
+      "bytes": 8024520,
+      "sha256": "d2d1723afc8fdb1fe434840f6a6e91a12b1f317db1ab1d3b6f2cfc5fc0e83aa1"
+    },
+    {
+      "path": "audio/shadow-monger-book-one/chapter-25.mp3",
+      "bytes": 8474960,
+      "sha256": "e6950aab124e68132d0157bbdd9c1eb83ef6824148820ed8822407dc6efb8c46"
+    },
+    {
+      "path": "audio/voice-review/cast_admiral_1.mp3",
+      "bytes": 340495,
+      "sha256": "6693e578857774af411f98694e0b83e10418a4ad7be1c0f5afb2cb753ff3f6cf"
+    },
+    {
+      "path": "audio/voice-review/cast_admiral_2.mp3",
+      "bytes": 351055,
+      "sha256": "d5de38b47dd2b98bc3fbc89ca0382377a21401fdd9d8e5ab1f8c1c87861983b5"
+    },
+    {
+      "path": "audio/voice-review/cast_amedda_1.mp3",
+      "bytes": 396175,
+      "sha256": "9077f73d68fbb784fb1c3ebe6ff79c22665821f9f4fda73b140a71d3e432f311"
+    },
+    {
+      "path": "audio/voice-review/cast_amedda_2.mp3",
+      "bytes": 408655,
+      "sha256": "af29d00432b20e333e692b7c4f6dd9b86e7d9fe7094639c338e836ed73073816"
+    },
+    {
+      "path": "audio/voice-review/cast_droid_1.mp3",
+      "bytes": 126415,
+      "sha256": "fea916433bff12bbe1527c0538891e8a4744defeccd6b7c17b0dd8161bb6a1a4"
+    },
+    {
+      "path": "audio/voice-review/cast_droid_2.mp3",
+      "bytes": 127855,
+      "sha256": "42b68fc278ec6b2960f6a45b06a6a7a02f858c869462996854f59fc0eb0af46b"
+    },
+    {
+      "path": "audio/voice-review/cast_duros_1.mp3",
+      "bytes": 90895,
+      "sha256": "6012c62fcf1ce2bc1ae9dbc3b3e5216e93adc52ba3029c9b401b6bd16bbb5110"
+    },
+    {
+      "path": "audio/voice-review/cast_duros_2.mp3",
+      "bytes": 89455,
+      "sha256": "943ae1e84d463871294bccbef3880871c7fe03612a37839d755b75db2b9a053c"
+    },
+    {
+      "path": "audio/voice-review/cast_greejatus_1.mp3",
+      "bytes": 115375,
+      "sha256": "73c5c4793f587591f21af91c9ba2748b4a581adf8ed6249660d3a20f211dbd75"
+    },
+    {
+      "path": "audio/voice-review/cast_greejatus_2.mp3",
+      "bytes": 134095,
+      "sha256": "99c70c75cb32d26d73f829c4bd2bc9cdfa3bada30cbd178f6e9daf07f51a929e"
+    },
+    {
+      "path": "audio/voice-review/cast_intelligence_1.mp3",
+      "bytes": 255535,
+      "sha256": "027578da630fbd88a08ef969cd0acbaf6553ff01ee6ec76dcfb4dac27827508a"
+    },
+    {
+      "path": "audio/voice-review/cast_intelligence_2.mp3",
+      "bytes": 240655,
+      "sha256": "1323a6107eb85dff4282b4d988a3c24dce754ff7cb9d326c3ab5cd1ad4f9ea95"
+    },
+    {
+      "path": "audio/voice-review/cast_officer_1.mp3",
+      "bytes": 216175,
+      "sha256": "3f96132c821479bc4b962a87b477b26d8800bfeb29556d1e4a3d5871117242ce"
+    },
+    {
+      "path": "audio/voice-review/cast_officer_2.mp3",
+      "bytes": 214255,
+      "sha256": "4f9a36aa0b898ee5cdd59d03eff2dfe7eaaf9fb37676dfac65a6cca9beeda4ab"
+    },
+    {
+      "path": "audio/voice-review/cast_palpatine_1.mp3",
+      "bytes": 370735,
+      "sha256": "87d7c2b9563a3854dabdd955c06a90c337ab83b45df17c538ab5ffb048311a1a"
+    },
+    {
+      "path": "audio/voice-review/cast_palpatine_2.mp3",
+      "bytes": 335695,
+      "sha256": "d1dc6c28faf0d45ca9eab8678e4cc68282f0b7fdac0ac563f412bc3fe1990337"
+    },
+    {
+      "path": "audio/voice-review/cast_patron_1.mp3",
+      "bytes": 48655,
+      "sha256": "4b419e1316a7adfab5a54b649bc66a5e5f417472325a0d4a59d407174aeccca5"
+    },
+    {
+      "path": "audio/voice-review/cast_patron_2.mp3",
+      "bytes": 33775,
+      "sha256": "bd1a4fad9169774142ce9f9ff596eeebee6bc14641c22281476597984df4ab3f"
+    },
+    {
+      "path": "audio/voice-review/cast_sim_1.mp3",
+      "bytes": 312175,
+      "sha256": "816c0c6f4411f3d0ae90504e0d589dd87c1037f39c10616fae868f4b887214f0"
+    },
+    {
+      "path": "audio/voice-review/cast_sim_2.mp3",
+      "bytes": 255535,
+      "sha256": "eaa693f2babfabd03d90fb8f0fcb7db76c5f6633fdf1aeac3e7e72003781c509"
+    },
+    {
+      "path": "audio/voice-review/cast_wuher_1.mp3",
+      "bytes": 212815,
+      "sha256": "4b660f76810831f6276979b03f91827efffc984e0f947689dd18d8e3346eb8d5"
+    },
+    {
+      "path": "audio/voice-review/cast_wuher_2.mp3",
+      "bytes": 267055,
+      "sha256": "e47b95486c6ca5f2119e44b6d5f01ae2221a1836223cadf73a221903593569c5"
+    },
+    {
+      "path": "audio/voice-review/han_gpt_a.mp3",
+      "bytes": 271375,
+      "sha256": "274d3d157b2f1d2a30a9b656dd34223b628abe16459c80f23b5cae143c3530e7"
+    },
+    {
+      "path": "audio/voice-review/han_gpt_b.mp3",
+      "bytes": 280495,
+      "sha256": "3658dbecc9d1d6235e36385563ce1cbb64424b38d61efc8d6249e5e07f5a8f50"
+    },
+    {
+      "path": "audio/voice-review/han_rvc_a.mp3",
+      "bytes": 289135,
+      "sha256": "ddcb97364070b5787860316da03299dc61cc6ebe55d9862f6d52f349dd552ef4"
+    },
+    {
+      "path": "audio/voice-review/han_rvc_b.mp3",
+      "bytes": 289135,
+      "sha256": "48308520ca7bd25d95923d0ee43108ff1e59f3ba7b13a3d55aa43c2942fd6758"
+    },
+    {
+      "path": "audio/voice-review/han_seed_a.mp3",
+      "bytes": 289135,
+      "sha256": "cc2593cd0b3eb78158345aa687c9032b09026dd6126e3f3fc2091eaf79e7dd19"
+    },
+    {
+      "path": "audio/voice-review/han_seed_b.mp3",
+      "bytes": 289135,
+      "sha256": "189fe04e13490d1d980a2312812396a4411fa839441e444b1d491160e3eb6993"
+    },
+    {
+      "path": "audio/voice-review/leia_r2_embedding.mp3",
+      "bytes": 275215,
+      "sha256": "dadbf22140af70a16bd80c917b7209ee26801a7e99a841e21a9bd953f131ac2f"
+    },
+    {
+      "path": "audio/voice-review/leia_r2_icl.mp3",
+      "bytes": 271855,
+      "sha256": "e2822e6934d39935fc2fffb94625c6c7a617a897f68834a8470c609a20b3da39"
+    },
+    {
+      "path": "audio/voice-review/original_han_a.mp3",
+      "bytes": 855535,
+      "sha256": "1c11f8c360295c0e9204b07827d0ae8b8294ec7dfe805ad95f80990ba2596a72"
+    },
+    {
+      "path": "audio/voice-review/original_han_b.mp3",
+      "bytes": 903055,
+      "sha256": "a0d1111440ec7edc2b2f5ae7b902730fe5a2910c810a38e0f6a339ed56e84499"
+    },
+    {
+      "path": "audio/voice-review/original_han_c.mp3",
+      "bytes": 840175,
+      "sha256": "70b62d101d506e0726e0a38098e915bbd8d673fca1519ec1fa48a9e2524e5c01"
+    },
+    {
+      "path": "audio/voice-review/original_leia_a.mp3",
+      "bytes": 793615,
+      "sha256": "649d9ccbaae70ad5aef69306564e1f8f3588e432a2fd13ffdaa90858e5c414b5"
+    },
+    {
+      "path": "audio/voice-review/original_leia_b.mp3",
+      "bytes": 816655,
+      "sha256": "c83f2d179859be7039e1d6f5e0add2b5e3fba8265d7f5e56a19b677dd3641057"
+    },
+    {
+      "path": "audio/voice-review/original_leia_c.mp3",
+      "bytes": 870895,
+      "sha256": "b398ce4e2f170ea4a0072042a3b0351be2e7e1b461033a97db0379db8a55cbcf"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_a_1.mp3",
+      "bytes": 329455,
+      "sha256": "b1cbe6178ab9bb58b3a7532886999dd3600a686210ded75460330adc80a75e26"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_a_2.mp3",
+      "bytes": 264655,
+      "sha256": "459267d004d454df67fcdf3f47d62f8b2f8f25020c7ff671081909f967d51270"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_a_3.mp3",
+      "bytes": 293455,
+      "sha256": "12194862fb88d9784a43ec70f2d75776cec78e5294758f3b01b66e7e3b64b871"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_b_1.mp3",
+      "bytes": 344815,
+      "sha256": "73d270491a2c2fbb2918340a54a7bec087f1c9b369468bfdae076968db2f9229"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_b_2.mp3",
+      "bytes": 268495,
+      "sha256": "6878803bb9bcb112684bcb512bef6b75bbf85b35bd7cb52256d7ec76bfcff1c4"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_b_3.mp3",
+      "bytes": 327535,
+      "sha256": "f3fd87599fa9c665b87ef68eb16b9e05c49cc9ea554bde83b4ffbd45673fdcf8"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_c_1.mp3",
+      "bytes": 328975,
+      "sha256": "daae279bfa2a1871145e310685dc9ba3cffb1cb326ce1c70b764cf7a3686c2fb"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_c_2.mp3",
+      "bytes": 429295,
+      "sha256": "ccae590332095d5ce723e10bf9962258057f23de33c523d9e3d1ddd056b305ed"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_c_3.mp3",
+      "bytes": 366415,
+      "sha256": "30875902e16c51b54f489caf4f2f2e67cfe41569b379295aa012b371b795e0d3"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_d_1.mp3",
+      "bytes": 268975,
+      "sha256": "e75c37a7b78cfbe2eb99a08616502bc6d47e1b6104f3e0c23157e6d87b3e2df7"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_d_2.mp3",
+      "bytes": 324175,
+      "sha256": "8dd092bed30d2a3f87d6f6ece130799d6a063436800531591662c8b9c70e4d8b"
+    },
+    {
+      "path": "audio/voice-review/vd2_han_d_3.mp3",
+      "bytes": 356815,
+      "sha256": "b20dff1e981dca3b1292a3804fb5982b0fce603f1c4734f1daa95433c15461e7"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_a_1.mp3",
+      "bytes": 366895,
+      "sha256": "cb8554a5dfea1f1dbba53579e403e1cea7f7190a9043b4a163f051df25cf3bbb"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_a_2.mp3",
+      "bytes": 321775,
+      "sha256": "26a4802f0cf057a0959ee9f2ddce245864d2e028d94fe2f7327d73a23c1a7118"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_a_3.mp3",
+      "bytes": 355375,
+      "sha256": "55482500335482904cc1893f306e3d2d1566b92e8ed9ec47a3228f455d679711"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_b_1.mp3",
+      "bytes": 329935,
+      "sha256": "5d7feedb63c950287622e25e6aa24357e1d8dcbb84719b94985de9605ad81a8a"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_b_2.mp3",
+      "bytes": 344335,
+      "sha256": "8e902170a5df62e973ab61bdf7f3eabf1b6dc3ec82a3335a819a771271cd890a"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_b_3.mp3",
+      "bytes": 362095,
+      "sha256": "4f29c5e3732dca5706b3dabc4b7cb73bb5e833572fdde9aaa9364b11f8dad36d"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_c_1.mp3",
+      "bytes": 376495,
+      "sha256": "aac482f192c770c4cf0c3e05ae73abec4c143823f9590e12db3159d191ea992f"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_c_2.mp3",
+      "bytes": 292975,
+      "sha256": "333a347fc6f68252b7a75a23f3d22c9d0cfd153e4259fc72cf10c040070e9559"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_c_3.mp3",
+      "bytes": 347215,
+      "sha256": "5f225757d5e5db849e882b807ab850901d2ffb9b0f6c980e63de9b7a5353264e"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_d_1.mp3",
+      "bytes": 300175,
+      "sha256": "27050c62b6afc7ed34083c9c3e6f2197e79808f27d80c36dab761f35b6256f11"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_d_2.mp3",
+      "bytes": 288175,
+      "sha256": "7b8c4cc9ea65edfba7cabffda5e169e7096fc005629e51d2693890082a601f3b"
+    },
+    {
+      "path": "audio/voice-review/vd2_leia_d_3.mp3",
+      "bytes": 306895,
+      "sha256": "73095f4ce62a43ba0c84a3355fef1dc20109f6e34718581d4970d70ab392c226"
+    },
+    {
+      "path": "audio/voice-review/vd_han_a.mp3",
+      "bytes": 345775,
+      "sha256": "efdf51034b02cbaec125b06559e54211425d486652e72e5269acd595806ef284"
+    },
+    {
+      "path": "audio/voice-review/vd_han_b.mp3",
+      "bytes": 303055,
+      "sha256": "e7ab5c9c39a08f13a01e57d3f7b942902ab9a65e3664b1036b0eafee31c5c869"
+    },
+    {
+      "path": "audio/voice-review/vd_han_c.mp3",
+      "bytes": 360175,
+      "sha256": "7c77cb069df88acd9fbe47feb0fabb16b599e9aa86c698c14ee5e5c8616a68e3"
+    },
+    {
+      "path": "audio/voice-review/vd_leia_a.mp3",
+      "bytes": 282895,
+      "sha256": "b4352e893eb2fcfe677f263a29c2041ed0aac8078e252edcf79e7522ea722f37"
+    },
+    {
+      "path": "audio/voice-review/vd_leia_b.mp3",
+      "bytes": 327535,
+      "sha256": "4def7c83b486116121a30b1e1d5ffdcf547793c653acc7ba81dea645c9ee700a"
+    },
+    {
+      "path": "audio/voice-review/vd_leia_c.mp3",
+      "bytes": 269455,
+      "sha256": "c1a00c5a653950ff59fe3e0e373ac8c880e896398dedb8db6e32e843866dba96"
+    },
+    {
+      "path": "text/hollow-throne/chapter-06.json",
+      "bytes": 50606,
+      "sha256": "b96b76fc8a0d0e6d074b3cc44373f396be3abe4b9651158d908b4d5a02471e9a"
+    },
+    {
+      "path": "text/hollow-throne/chapter-07.json",
+      "bytes": 57033,
+      "sha256": "d5a34276f441d260f51aa50891a2edd12108d1dae91a559eae6e51c0ffad5fb8"
+    },
+    {
+      "path": "text/hollow-throne/chapter-08.json",
+      "bytes": 62945,
+      "sha256": "6ec6e6c2deaafefc63a414a6e3c8755494e2de6723810add3e89e0d1523079d5"
+    },
+    {
+      "path": "text/hollow-throne/chapter-09.json",
+      "bytes": 60702,
+      "sha256": "af8db25cbb0c63e88639935d9d0ab784c46f1c3c748eb998bdccec534f5cfee4"
+    },
+    {
+      "path": "text/hollow-throne/chapter-10.json",
+      "bytes": 90777,
+      "sha256": "7cc972fe0addc9c00ee8c94103cd85f2082c7dc690898c977c74d4ff10b2753e"
+    },
+    {
+      "path": "text/hollow-throne/chapter-11.json",
+      "bytes": 68708,
+      "sha256": "14cc83d15a16b8000ca6aa234a00c640cb6395469f2285b3755e7c238ecd5586"
+    },
+    {
+      "path": "text/hollow-throne/chapter-12.json",
+      "bytes": 88382,
+      "sha256": "df967dc1829bb22e4f9fae4d89bc30a46cbbe618fb29c645fe42e086fed8d926"
+    },
+    {
+      "path": "text/hollow-throne/chapter-13.json",
+      "bytes": 81818,
+      "sha256": "1a4f8ef22a8d282ee6bdb94edff97d7503ad70fc8fb81b23e57fad58f5a56ab2"
+    },
+    {
+      "path": "text/hollow-throne/chapter-14.json",
+      "bytes": 89633,
+      "sha256": "bd9fea2e8044b153a45ec36e4af0df8fdc3612b3b98f3481c1f75e3437b09379"
+    },
+    {
+      "path": "text/hollow-throne/chapter-15.json",
+      "bytes": 70817,
+      "sha256": "510ed99cc4acba540d59eaa419fd410460a2ad1a759307e5882eef6657be2516"
+    },
+    {
+      "path": "text/hollow-throne/chapter-16.json",
+      "bytes": 98488,
+      "sha256": "93ca8955dd58fe3b0212d555fb13d9aa78cad98d3ebe42ad5b8943688fe7f8a8"
+    },
+    {
+      "path": "text/hollow-throne/chapter-17.json",
+      "bytes": 38623,
+      "sha256": "0b650415efd7e7fc9c7fdbb0f5499720879d2c6ffb4b8470f47fa5d510b5e6f5"
+    },
+    {
+      "path": "text/hollow-throne/chapter-18.json",
+      "bytes": 42391,
+      "sha256": "243f82e9743837876d0ddd1aa72cf774ebff5c54e708bb13c8dbf0d04cd1bb0f"
+    },
+    {
+      "path": "text/hollow-throne/chapter-19.json",
+      "bytes": 37883,
+      "sha256": "20c5639816afb5d5ab84380d652f3f7634e19c23e4bc8f59c00dd402b3b68567"
+    },
+    {
+      "path": "text/hollow-throne/chapter-20.json",
+      "bytes": 39424,
+      "sha256": "c13c84561dea3e955f3c8e21bc5039d82bb6047407980e6eefff182d2a28687a"
+    },
+    {
+      "path": "text/hollow-throne/chapter-21.json",
+      "bytes": 52387,
+      "sha256": "e7d47a65434d545bcfa6beac80b3437acf3eac07876cf195745e6ee3c8215c01"
+    },
+    {
+      "path": "text/hollow-throne/chapter-22.json",
+      "bytes": 37329,
+      "sha256": "6b1e7a4e2044e3d800631c665cfde58b2ec40300daa62b50b7bb87675aa5a289"
+    },
+    {
+      "path": "text/hollow-throne/chapter-23.json",
+      "bytes": 35697,
+      "sha256": "9f2969f22d6c8927b8edceaf1e938d1f500747433c394a149d1fb494e629f497"
+    },
+    {
+      "path": "text/hollow-throne/chapter-24.json",
+      "bytes": 49175,
+      "sha256": "c5f1d439e6e1b52f91a25d26ad671ddeed90471b14cf2b282a93cdabe5d17938"
+    },
+    {
+      "path": "text/hollow-throne/chapter-25.json",
+      "bytes": 32484,
+      "sha256": "6a3eb63a73ddc4d3fec51188e7361f62efd1f61f10b9e97d8325f86af87cb074"
+    },
+    {
+      "path": "text/hollow-throne/chapter-26.json",
+      "bytes": 32805,
+      "sha256": "f3bcf868817a6a672c1d5b3d1d8f7eff6cdba66b18eb862e1010022dc365b2b1"
+    },
+    {
+      "path": "text/hollow-throne/chapter-27.json",
+      "bytes": 39897,
+      "sha256": "c0a92d53ddfdde421f9b0ed24ff865a6bb4f7d039ca9c32ea19673fc5eb52573"
+    },
+    {
+      "path": "text/hollow-throne/chapter-28.json",
+      "bytes": 34179,
+      "sha256": "ea9495f44ee82d48687b21d852e6a5bb6831767bee9f58933272f957ea1d49d3"
+    },
+    {
+      "path": "text/hollow-throne/chapter-29.json",
+      "bytes": 33563,
+      "sha256": "e19c8f4eccc19565fcfba1e4d3bd9150b69f7b2d07095822877cc788069de0aa"
+    },
+    {
+      "path": "text/hollow-throne/chapter-30.json",
+      "bytes": 47016,
+      "sha256": "61c973fb5bd1b0454b60aeed539c732f74829cc8c29c01c58e38dd4c1849d938"
+    },
+    {
+      "path": "text/hollow-throne/chapter-31.json",
+      "bytes": 43872,
+      "sha256": "73a448185544c398077aaae9db7db6e960a1eadb1353b037478b27dc7e19f24e"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-01.json",
+      "bytes": 36926,
+      "sha256": "ddae553decff7536d9accf27b9104c15150c5c12a81168233ca23c5578e6ef23"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-02.json",
+      "bytes": 38383,
+      "sha256": "e9c4c26a92e4f75db75fa35adc0f97d744d7b97078680fe19fbdf7fbec58d1a1"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-03.json",
+      "bytes": 42970,
+      "sha256": "b1dd3c8dc25b3e61de62b7dbcb9bc8d92f99ec3cb86dd3df18a2f0ea2acaa97b"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-04.json",
+      "bytes": 38322,
+      "sha256": "114c5feedff478edc21ea40c30a31599a0e5dca025751014711bedd640b086dc"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-05.json",
+      "bytes": 36624,
+      "sha256": "75b773d9758c863a533c6bd51874c64503f5e503bbb8f72c206ab20d48b50554"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-06.json",
+      "bytes": 37225,
+      "sha256": "452b734581ce36754bed546a2acfd0d4cee722d3ab2449f9ae3ea526cf668a45"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-07.json",
+      "bytes": 40151,
+      "sha256": "684d8e0d74133c92215469fe3ebabef9b204fd0931eab27f5cb450e8778dd499"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-08.json",
+      "bytes": 38551,
+      "sha256": "927d608f74bbabcdab4585b7d95b5ca689d644f7d858d739a8bd5fa26984b48e"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-09.json",
+      "bytes": 38321,
+      "sha256": "017cccec53cfd954aebf50a80db25d362c6dba8c030676af8885a938a9516f12"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-10.json",
+      "bytes": 37812,
+      "sha256": "c0d0dc5d71910622262bd1dac4fa250f15922184750eb4efcfe96d40c2a001d7"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-11.json",
+      "bytes": 34639,
+      "sha256": "969cc5461e5c2111b5c0a33e8026c64e6fe1b10ca267e40ce46575788c2d0ee2"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-12.json",
+      "bytes": 31540,
+      "sha256": "3ad09bb9dcb156b08a123469582500e8ec712d9122a48ce5c2dfbff962081bb0"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-13.json",
+      "bytes": 30927,
+      "sha256": "0f64ba08331084c8d39f12fdba6d70b0602440fa952e347d66b96ca8b18e3232"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-14.json",
+      "bytes": 35318,
+      "sha256": "057688f850bc1f9b78a289cda8aa1a7a2aac2f96440c81a4047e746d66d72781"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-15.json",
+      "bytes": 43801,
+      "sha256": "a461667bad864f673fc2d13637c7d0f631378c82016387535165780392bc707a"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-16.json",
+      "bytes": 34532,
+      "sha256": "e19a6450b1f82be6c9891ea14e4afe8d48518b6e45c4b1c212cd241d427fb248"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-17.json",
+      "bytes": 33871,
+      "sha256": "76655c1253b95c3caeb2ac3280ee2af9d7764dc449ab1002aa0003a3d91249c5"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-18.json",
+      "bytes": 34142,
+      "sha256": "77d633c0c07f0a549409d7b89e8cd1b58e64501dd11472a8e9fe4e6760f89b32"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-19.json",
+      "bytes": 32767,
+      "sha256": "024f7fe2898fba75b16394fdd0823e45e0810beda04219e8bf8cde2ab640272c"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-20.json",
+      "bytes": 41559,
+      "sha256": "893efd6b10793e5a8429b714151b45b378f0d6df958a48c584bfee9da3394048"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-21.json",
+      "bytes": 42253,
+      "sha256": "892b34cc3e363b490a24f0d56d9af0f1ea0919841935218deaf5dbf1c2a59194"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-22.json",
+      "bytes": 42037,
+      "sha256": "8a4a22f0ca86bd629c5734f510997d11c131eb411bafab7047807d7a71bce3d7"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-23.json",
+      "bytes": 46978,
+      "sha256": "2b6902e29de6d14141231af79d95ed7166b9aebd910622bcac8ff4741a734f8b"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-24.json",
+      "bytes": 37816,
+      "sha256": "a942142f7f0d3430ce9c588d2f4524fc22bdb6983ef6a2ad4af979346106ed0a"
+    },
+    {
+      "path": "text/shadow-monger-book-one/chapter-25.json",
+      "bytes": 41248,
+      "sha256": "82a35b733c05539407caa33b81fffbcf1e462d1ff054388ad3a74cd35ab4eeed"
+    }
+  ],
+  "previousWorkerShell": [
+    "./",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "core.js",
+    "icons.js",
+    "storage.js",
+    "mp3.js",
+    "updates.js",
+    "reader.js",
+    "viewport.js",
+    "playback.js",
+    "progress.js",
+    "sleep.js",
+    "voice-review.js",
+    "volume-test.js",
+    "casting-view.js",
+    "manifest.webmanifest",
+    "catalog.json",
+    "version.json",
+    "assets/voice-auditions.json",
+    "assets/original-casting.json",
+    "assets/voice-design.json",
+    "assets/supporting-cast.json",
+    "assets/voice-design-round1.json",
+    "assets/icon-180.png",
+    "assets/icon-192.png",
+    "assets/icon-512.png",
+    "assets/hollow-throne.png",
+    "assets/hollow-throne-square.png",
+    "assets/shadow-monger-book-one.svg"
+  ],
+  "coverAssets": [
+    {
+      "path": "assets/hollow-throne-stories.png",
+      "bytes": 179241,
+      "sha256": "68f9195a7fa36480ac5a69f99c93cd4d7f10c6a56c9f0d984c5cee79e24c2ae2"
+    },
+    {
+      "path": "assets/hollow-throne-stories-square.png",
+      "bytes": 123782,
+      "sha256": "9e9d51f41a5c7e8514a75d8267e738a6aa85456c858ca3173b65659e87bf54ef"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": {
+        "id": "hollow-throne-stories-01",
+        "number": 1,
+        "title": "The Literal Hollow Throne",
+        "src": "audio/hollow-throne-stories/chapter-01.mp3",
+        "duration": 1691.1419375,
+        "transcript": "text/hollow-throne-stories/chapter-01.json"
+      },
+      "manuscript": {
+        "path": "manuscript/hollow-throne-stories/chapter-01.md",
+        "bytes": 23563,
+        "sha256": "a5b023d31457db4c51e870ad0f19ba4eac71968a36263e37886bab88c26a7e2d"
+      },
+      "audio": {
+        "path": "audio/hollow-throne-stories/chapter-01.mp3",
+        "bytes": 40589278,
+        "sha256": "f7af32515f364e390aa3166b0f4d6147d8f10c708618177eedefe7b97218e528"
+      },
+      "reader": {
+        "path": "text/hollow-throne-stories/chapter-01.json",
+        "bytes": 52315,
+        "sha256": "b41d184b8dd323798ee99cba56250f025d19bb676738b8641be4cfd0e39e65cd"
+      },
+      "paragraphs": 255,
+      "frameDuration": 1691.1839999969027
+    }
+  ]
+}
